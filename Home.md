@@ -5,6 +5,6 @@ It features a wide array of pre-imported arma 3 maps and management tools for ev
 
 Index:
 1. [Home](https://github.com/MnkyArts/LA3MAP/wiki/Home)
-2. Installation
-  2.1 Docker
-  2.2 NPM
+2. Installation  
+  2.1 Docker  
+  2.2 NPM  
